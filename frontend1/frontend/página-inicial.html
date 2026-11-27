@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DevLens - Conectando Desenvolvedores e Empresas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    html, body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #420D96 0%, #31165E 50%, #130932 100%);
+      color: #e0dbf7;
+      min-height: 100vh;
+      margin: 0;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e1437;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #6b4ed9;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="pb-24">
+
+<header class="fixed top-0 left-0 right-0 bg-[rgba(18,10,40,0.85)] backdrop-blur-sm border-b border-purple-700 z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+    <div class="flex items-center space-x-3">
+      <span class="text-white font-bold text-xl tracking-wide select-none">DevLens</span>
+    </div>
+    <nav class="flex space-x-8 text-purple-300 font-semibold">
+      <a href="#devs" class="hover:text-purple-100 transition">Desenvolvedores</a>
+      <a href="#empresas" class="hover:text-purple-100 transition">Empresas</a>
+      <a href="#recursos" class="hover:text-purple-100 transition">Recursos</a>
+      <a href="#depoimentos" class="hover:text-purple-100 transition">Depoimentos</a>
+      <a href="#contato" class="hover:text-purple-100 transition">Contato</a>
+    </nav>
+    <a href="login.html" class="bg-purple-600 hover:bg-purple-700 text-white px-5 py-2 rounded-md font-semibold transition select-none">Login</a>
+  </div>
+</header>
+
+<section class="pt-24 px-6 max-w-7xl mx-auto text-center select-none">
+  <h1 class="text-6xl font-extrabold tracking-tight leading-tight mb-4 text-purple-300 animate-fadeInDown">
+    Conectando <span class="text-purple-500">Desenvolvedores</span> e <span class="text-purple-500">Empresas</span>
+  </h1>
+  <p class="max-w-3xl mx-auto text-purple-200 text-xl mb-8 animate-fadeInDown">
+    Encontre o projeto ideal, equipe sua ideia e transforme o futuro da tecnologia com a gente.
+  </p>
+  <a href="login.html" class="inline-block bg-purple-600 hover:bg-purple-700 text-white font-bold px-8 py-3 rounded-md shadow-lg transition animate-fadeInUp">
+    Comece Agora
+  </a>
+</section>
+
+<section id="devs" class="mt-20 max-w-7xl mx-auto px-6 grid grid-cols-2 gap-12 items-center select-none">
+  <div class="animate-slideInLeft flex justify-center items-center bg-[rgba(66,13,150,0.2)] rounded-xl p-8 h-60">
+    <p class="text-purple-200 text-xl font-medium">Explore oportunidades personalizadas para seu perfil.</p>
+  </div>
+  <div>
+    <h2 class="text-3xl font-bold text-purple-300 mb-4">Para Desenvolvedores</h2>
+    <p class="text-purple-200 mb-6">Cadastre seu perfil, encontre projetos alinhados com seu talento e conecte-se com empresas que valorizam suas habilidades.</p>
+    <ul class="list-disc list-inside text-purple-200 space-y-2">
+      <li>Acesso a oportunidades exclusivas</li>
+      <li>Gerenciamento simples de projetos</li>
+      <li>Comunicação direta com empresas</li>
+    </ul>
+    </div>
+</section>
+
+<section id="empresas" class="mt-32 max-w-7xl mx-auto px-6 grid grid-cols-2 gap-12 items-center select-none">
+  <div>
+    <h2 class="text-3xl font-bold text-purple-300 mb-4">Para Empresas</h2>
+    <p class="text-purple-200 mb-6">Publique seus projetos, encontre os melhores desenvolvedores e acelere suas entregas com eficiência e qualidade.</p>
+    <ul class="list-disc list-inside text-purple-200 space-y-2">
+      <li>Acesso a talentos qualificados</li>
+      <li>Plataforma segura e intuitiva</li>
+      <li>Gerenciamento de equipes e prazos</li>
+    </ul>
+    </div>
+  <div class="animate-slideInRight flex justify-center items-center bg-[rgba(66,13,150,0.2)] rounded-xl p-8 h-60">
+    <p class="text-purple-200 text-xl font-medium">Encontre os melhores talentos com facilidade.</p>
+  </div>
+</section>
+
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  if(menuBtn && mobileMenu){
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  }
+</script>
+
+<style>
+  @keyframes fadeInDown {
+    0% { opacity: 0; transform: translateY(-20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slideInLeft {
+    0% { opacity: 0; transform: translateX(-30px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideInRight {
+    0% { opacity: 0; transform: translateX(30px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+  .animate-fadeInDown { animation: fadeInDown 0.6s ease forwards; }
+  .animate-fadeInUp { animation: fadeInUp 0.6s ease forwards; }
+  .animate-slideInLeft { animation: slideInLeft 0.6s ease forwards; }
+  .animate-slideInRight { animation: slideInRight 0.6s ease forwards; }
+</style>
+
+</body>
+</html>
